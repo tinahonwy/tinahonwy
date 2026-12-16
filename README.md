@@ -22,11 +22,19 @@
   <img src="https://flagcdn.com/24x18/hk.png" title="Hong Kong">
 
 ### 🛠 Skills
-**Languages:**<br>
-<img src="https://skillicons.dev/icons?i=py,c,js,html" /> + **Verilog**
+**Languages:**
+- <img src="https://skillicons.dev/icons?i=py" height="20"> Python
+- <img src="https://skillicons.dev/icons?i=c" height="20"> C
+- <img src="https://skillicons.dev/icons?i=js" height="20"> JavaScript
+- <img src="https://skillicons.dev/icons?i=html" height="20"> HTML
+- Verilog
 
-**Tools:**<br>
-<img src="https://skillicons.dev/icons?i=androidstudio,apple,ps" /> + **Procreate** · **Clip Studio Paint**
+**Tools:**
+- <img src="https://skillicons.dev/icons?i=androidstudio" height="20"> Android Studio
+- <img src="https://skillicons.dev/icons?i=apple" height="20"> iOS
+- <img src="https://skillicons.dev/icons?i=ps" height="20"> Photoshop
+- Procreate
+- Clip Studio Paint
 
 **Areas:**
 - Android / iOS App Development
@@ -38,6 +46,6 @@
 - Biosignal Processing (ECG / PPG / IMU)
 
 ### 🎓 Education
-- **M.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
+- <img src="ntust.png" height="20"> **M.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
   - Thesis: *SDS: A STFT-Aware Dual-Stream Model for Simultaneous Speech Super Resolution and Noise Reduction*
-- **B.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
+- <img src="ntust.png" height="20"> **B.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
