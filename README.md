@@ -1,4 +1,4 @@
-## From heartbeats to apps 💓📱
+## Hi, I'm Kai-Ting (Tina) 👋
 
 <img src="heartbeat_banner.svg" width="100%" />
 
