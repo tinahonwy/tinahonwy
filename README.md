@@ -1,7 +1,6 @@
 ## Hi there 👋 I'm Kai-Ting (Tina)
 
-<img src="typing.svg" />
-<img src="ecg_cat.svg" width="100%" />
+<img src="header.svg" width="100%" />
 
 * 🔭 App & AI Engineer — building apps with on-device AI for medical sensing chips
 * 📍 From Taiwan <img src="https://flagcdn.com/24x18/tw.png" title="Taiwan">
