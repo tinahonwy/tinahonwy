@@ -1,6 +1,6 @@
-## Hi there 👋 I'm Kai-Ting (Tina)
+## From heartbeats to apps 💓📱
 
-<img src="header.svg" width="100%" />
+<img src="heartbeat_banner.svg" width="100%" />
 
 * 🔭 App & AI Engineer — building apps with on-device AI for medical sensing chips
 * 📍 From Taiwan <img src="https://flagcdn.com/24x18/tw.png" title="Taiwan">
