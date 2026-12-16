@@ -34,6 +34,6 @@
 - Biosignal Processing (ECG / PPG / IMU)
 
 ### 🎓 Education
-- **M.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
+- <img src="ntust.png" height="20"> **M.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
   - Thesis: *SDS: A STFT-Aware Dual-Stream Model for Simultaneous Speech Super Resolution and Noise Reduction*
-- **B.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
+- <img src="ntust.png" height="20"> **B.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
