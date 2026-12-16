@@ -4,8 +4,21 @@
 - 🌱 Currently learning: AI, iOS App Design, LLMs
 - 🎨 Hobbies: drawing, crafts, violin, piano, hanging out with my two cats 🐱🐱
 - 🏸 Sports: badminton, swimming
-- ✈️ Love traveling — been to many countries
-  🇬🇧 🇫🇷 🇳🇱 🇧🇪 🇩🇪 🇨🇭 🇨🇿 🇦🇹 🇪🇸 🇮🇹 🇯🇵 🇰🇷 🇸🇬 🇭🇰
+- ✈️ Love traveling — been to many countries<br>
+  <img src="https://flagcdn.com/24x18/gb.png" title="UK">
+  <img src="https://flagcdn.com/24x18/fr.png" title="France">
+  <img src="https://flagcdn.com/24x18/nl.png" title="Netherlands">
+  <img src="https://flagcdn.com/24x18/be.png" title="Belgium">
+  <img src="https://flagcdn.com/24x18/de.png" title="Germany">
+  <img src="https://flagcdn.com/24x18/ch.png" title="Switzerland">
+  <img src="https://flagcdn.com/24x18/cz.png" title="Czech Republic">
+  <img src="https://flagcdn.com/24x18/at.png" title="Austria">
+  <img src="https://flagcdn.com/24x18/es.png" title="Spain">
+  <img src="https://flagcdn.com/24x18/it.png" title="Italy">
+  <img src="https://flagcdn.com/24x18/jp.png" title="Japan">
+  <img src="https://flagcdn.com/24x18/kr.png" title="South Korea">
+  <img src="https://flagcdn.com/24x18/sg.png" title="Singapore">
+  <img src="https://flagcdn.com/24x18/hk.png" title="Hong Kong">
 
 ### 🛠 Skills
 **Languages:** Python · C · JavaScript · HTML · Verilog
