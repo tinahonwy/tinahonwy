@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi there 👋 I'm Kai-Ting (Tina)
 
-<!--
-**tinahonwy/tinahonwy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 App & AI Engineer — building apps with on-device AI for medical sensing chips
+- 🌱 Currently learning: AI, iOS App Design, LLMs
+- 🎨 Hobbies: drawing, crafts, violin, piano, hanging out with my two cats 🐱🐱
+- 🏸 Sports: badminton, swimming
+- ✈️ Love traveling — been to many countries
+  🇬🇧 🇫🇷 🇳🇱 🇧🇪 🇩🇪 🇨🇭 🇨🇿 🇦🇹 🇪🇸 🇮🇹 🇯🇵 🇰🇷 🇸🇬 🇭🇰
 
-Here are some ideas to get you started:
+### 🛠 Skills
+**Languages:** Python · C · JavaScript · HTML · Verilog
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Areas:**
+- Android / iOS App Development
+- UI Design
+- 2D Digital Illustration (Procreate · Clip Studio Paint · Photoshop)
+- Firmware Development
+- AI Model Training
+- Speech Processing (Super-Resolution / Noise Reduction)
+- Biosignal Processing (ECG / PPG / IMU)
+
+### 🎓 Education
+- **M.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
+  - Thesis: *SDS: A STFT-Aware Dual-Stream Model for Simultaneous Speech Super Resolution and Noise Reduction*
+- **B.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
