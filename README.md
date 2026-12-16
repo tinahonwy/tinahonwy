@@ -1,51 +1,25 @@
 ## Hi there 👋 I'm Kai-Ting (Tina)
 
-- 🔭 App & AI Engineer — building apps with on-device AI for medical sensing chips
-- 📍 From Taiwan <img src="https://flagcdn.com/24x18/tw.png" title="Taiwan">
-- 🌱 Currently learning: Biomedical AI, iOS App Design, LLMs
-- 🎨 Hobbies: drawing, crafts, violin, piano, hanging out with my two cats 🐱🐱
-- 🏸 Sports: badminton, swimming
-- ✈️ Love traveling — been to many countries<br>
-  <img src="https://flagcdn.com/24x18/gb.png" title="UK">
-  <img src="https://flagcdn.com/24x18/fr.png" title="France">
-  <img src="https://flagcdn.com/24x18/nl.png" title="Netherlands">
-  <img src="https://flagcdn.com/24x18/be.png" title="Belgium">
-  <img src="https://flagcdn.com/24x18/de.png" title="Germany">
-  <img src="https://flagcdn.com/24x18/ch.png" title="Switzerland">
-  <img src="https://flagcdn.com/24x18/cz.png" title="Czech Republic">
-  <img src="https://flagcdn.com/24x18/at.png" title="Austria">
-  <img src="https://flagcdn.com/24x18/es.png" title="Spain">
-  <img src="https://flagcdn.com/24x18/it.png" title="Italy">
-  <img src="https://flagcdn.com/24x18/jp.png" title="Japan">
-  <img src="https://flagcdn.com/24x18/kr.png" title="South Korea">
-  <img src="https://flagcdn.com/24x18/sg.png" title="Singapore">
-  <img src="https://flagcdn.com/24x18/hk.png" title="Hong Kong">
+App & AI engineer building mobile apps with **on-device AI for medical sensing chips** — from biosignal processing (ECG / PPG / IMU) to the Android/iOS apps that run it. 📍 Taiwan <img src="https://flagcdn.com/24x18/tw.png" height="14">
 
-### 🛠 Skills
-**Languages:**
-- <img src="https://skillicons.dev/icons?i=py" height="20"> Python
-- <img src="https://skillicons.dev/icons?i=c" height="20"> C
-- <img src="https://skillicons.dev/icons?i=js" height="20"> JavaScript
-- <img src="https://skillicons.dev/icons?i=html" height="20"> HTML
-- Verilog
+- 🔬 **Focus:** biomedical AI, wearable vital-sign monitoring, BLE device apps
+- 🌱 **Learning:** iOS app design, LLMs
+- 🎨 **Off the clock:** drawing, crafts, violin, piano, badminton, swimming, and my two cats 🐱🐱
 
-**Tools:**
-- <img src="https://skillicons.dev/icons?i=androidstudio" height="20"> Android Studio
-- <img src="https://skillicons.dev/icons?i=apple" height="20"> iOS
-- <img src="https://skillicons.dev/icons?i=ps" height="20"> Photoshop
-- Procreate
-- Clip Studio Paint
+### 🛠 Tech
+<img src="https://skillicons.dev/icons?i=py,c,js,html,kotlin,swift,androidstudio,apple,ps&perline=9" height="48" />
+<img src="verilog.png" height="48" title="Verilog" alt="Verilog" />
+<img src="procreate.png" height="48" title="Procreate" alt="Procreate" />
+<img src="clipstudio.png" height="48" title="Clip Studio Paint" alt="Clip Studio Paint" />
 
-**Areas:**
-- Android / iOS App Development
-- UI Design
-- 2D Digital Illustration
-- Firmware Development
-- AI Model Training (Biomedical / Speech)
-- Speech Processing (Super-Resolution / Noise Reduction)
-- Biosignal Processing (ECG / PPG / IMU)
+- **Mobile:** Android (Kotlin/Java), iOS (Swift), Bluetooth LE, UI design
+- **AI / Signal:** biomedical model training, speech super-resolution & noise reduction, ECG/PPG/IMU processing
+- **Hardware:** firmware development, Verilog
+- **Art:** Photoshop, Procreate, Clip Studio Paint
 
 ### 🎓 Education
-- <img src="ntust.png" height="20"> **M.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
-  - Thesis: *SDS: A STFT-Aware Dual-Stream Model for Simultaneous Speech Super Resolution and Noise Reduction*
-- <img src="ntust.png" height="20"> **B.S.** in Electronic Engineering, National Taiwan University of Science and Technology (NTUST)
+<img src="ntust.png" height="20"> **M.S. & B.S., Electronic Engineering**, National Taiwan University of Science and Technology (NTUST)
+> Thesis: *SDS: A STFT-Aware Dual-Stream Model for Simultaneous Speech Super Resolution and Noise Reduction*
+
+### ✈️ Places I've been
+<img src="https://flagcdn.com/24x18/gb.png" height="14"> <img src="https://flagcdn.com/24x18/fr.png" height="14"> <img src="https://flagcdn.com/24x18/nl.png" height="14"> <img src="https://flagcdn.com/24x18/be.png" height="14"> <img src="https://flagcdn.com/24x18/de.png" height="14"> <img src="https://flagcdn.com/24x18/ch.png" height="14"> <img src="https://flagcdn.com/24x18/cz.png" height="14"> <img src="https://flagcdn.com/24x18/at.png" height="14"> <img src="https://flagcdn.com/24x18/es.png" height="14"> <img src="https://flagcdn.com/24x18/it.png" height="14"> <img src="https://flagcdn.com/24x18/jp.png" height="14"> <img src="https://flagcdn.com/24x18/kr.png" height="14"> <img src="https://flagcdn.com/24x18/sg.png" height="14"> <img src="https://flagcdn.com/24x18/hk.png" height="14">
