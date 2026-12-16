@@ -1,6 +1,7 @@
 ## Hi there 👋 I'm Kai-Ting (Tina)
 
 - 🔭 App & AI Engineer — building apps with on-device AI for medical sensing chips
+- 📍 From Taiwan <img src="https://flagcdn.com/24x18/tw.png" title="Taiwan">
 - 🌱 Currently learning: AI, iOS App Design, LLMs
 - 🎨 Hobbies: drawing, crafts, violin, piano, hanging out with my two cats 🐱🐱
 - 🏸 Sports: badminton, swimming
