@@ -13,13 +13,15 @@ Languages:
 - <img src="https://skillicons.dev/icons?i=c" height="20"> C
 - <img src="https://skillicons.dev/icons?i=js" height="20"> JavaScript
 - <img src="https://skillicons.dev/icons?i=html" height="20"> HTML
-- <img src="verilog.png" height="20"> Verilog
+- <img src="verilog.png?v=2" height="20"> Verilog
 
 Tools:
 - <img src="https://skillicons.dev/icons?i=androidstudio" height="20"> Android Studio
 - <img src="https://skillicons.dev/icons?i=apple" height="20"> iOS
+- <img src="https://skillicons.dev/icons?i=vscode" height="20"> VS Code
+- <img src="https://skillicons.dev/icons?i=linux" height="20"> Linux
 - <img src="https://skillicons.dev/icons?i=ps" height="20"> Photoshop
-- <img src="procreate.png" height="20"> Procreate
+- <img src="procreate.png?v=2" height="20"> Procreate
 - <img src="clipstudio.png" height="20"> Clip Studio Paint
 
 Areas:
