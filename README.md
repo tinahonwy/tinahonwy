@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Kai-Ting (Tina)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F7A41D&width=600&lines=App+%26+AI+Engineer+%F0%9F%93%B1;On-device+AI+for+medical+sensing+chips;ECG+%2F+PPG+%2F+IMU+signal+processing;Drawing+%F0%9F%8E%A8+%7C+Violin+%F0%9F%8E%BB+%7C+Cats+%F0%9F%90%B1" />
+<img src="typing.svg" />
 
 * 🔭 App & AI Engineer — building apps with on-device AI for medical sensing chips
 * 📍 From Taiwan <img src="https://flagcdn.com/24x18/tw.png" title="Taiwan">
